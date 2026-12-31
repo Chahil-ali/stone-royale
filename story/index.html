@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Stories</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#1a0b28;color:#fff;font:700 18px/1.4 system-ui,sans-serif;padding:18px 16px 60px;max-width:520px;margin:auto}h1{font-size:26px;margin:0 0 6px}p{margin:0 0 14px;font-weight:500;opacity:.9}button{display:block;width:100%;min-height:58px;border:0;border-radius:16px;font:800 19px system-ui,sans-serif;background:#ffc93c;color:#1a0b12;margin:0 0 12px}button.c{background:#fff}button.k{background:#4ade80}button:active{transform:scale(.98)}img{display:block;width:100%;border-radius:18px;margin:0 0 10px;-webkit-touch-callout:default}section{margin:26px 0 0}</style></head><body>
+<h1>Story in 4 steps</h1><p>1. Copy the link.<br>2. Press "Send to Instagram" and choose Story.<br>3. In the story: sticker button, then Link (Lien), paste.<br>4. Put the link under the yellow arrow and share.</p>
+<button class="c" id="c">1. Copy the link</button>
+<section><img src="1.jpg" alt="The game is out"><button data-n="1">2. Send to Instagram</button></section>
+<section><img src="2.jpg" alt="Pick your fighter"><button data-n="2">Send to Instagram</button></section>
+<section><img src="3.jpg" alt="Dinner"><button data-n="3">Send to Instagram</button></section>
+<section><img src="4.jpg" alt="Android soon"><button data-n="4">Send to Instagram</button></section>
+<script>
+const L="https://chahil-ali.github.io/stone-royale/",c=document.getElementById("c"),files={};
+c.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(L);ok=true}catch(e){const t=document.createElement("textarea");t.value=L;document.body.append(t);t.select();ok=document.execCommand("copy");t.remove()}c.textContent=ok?"Link copied ✓":L;if(ok)c.className="k"};
+/* the pictures are loaded before the press: the phone opens its share window only directly after a touch */
+for(const b of document.querySelectorAll("[data-n]")){const n=b.dataset.n;fetch(n+".jpg").then(r=>r.blob()).then(x=>files[n]=new File([x],"stone-royale-"+n+".jpg",{type:"image/jpeg"})).catch(()=>{});
+b.onclick=async()=>{const f=files[n];if(f&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){if(e.name!=="AbortError")b.textContent="Hold the picture, then Save to Photos"}}else b.textContent="Hold the picture, then Save to Photos"}}
+</script></body></html>
