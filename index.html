@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stone Royale | 40 مقاتل، جزيرة وحدة</title>
+<meta name="description" content="40 مقاتل، جزيرة وحدة، وواحد غادي يبقى واقف. لعب بكينجي وصحابو. فابور على App Store.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stone Royale 🔥 لعبة كينجي الجديدة">
+<meta property="og:description" content="40 مقاتل، جزيرة وحدة. فابور على App Store.">
+<meta property="og:image" content="https://chahil-ali.github.io/stone-royale/share.jpg">
+<meta property="og:url" content="https://chahil-ali.github.io/stone-royale/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c0b38">
+<link rel="canonical" href="https://chahil-ali.github.io/stone-royale/">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" as="font" type="font/woff2" href="changa-arabic-800-normal.woff2" crossorigin>
+<style>
+@font-face{font-family:Big;font-weight:800;src:url(changa-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Big;font-weight:800;src:url(barlow-condensed-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+:root{--ink:#1a0b12;--night:#1c0b38;--gold:#ffc93c;--red:#e8421d;--bar:112px}
+*{box-sizing:border-box;margin:0}
+html{background:var(--night);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:500 17px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#fff;overflow-x:hidden;padding-bottom:calc(var(--bar) + 20px + env(safe-area-inset-bottom));background:linear-gradient(#1c0b38,#3a1064 40%,#7a1a4c 78%,#1c0b38)}
+h1,h2,h3,.big{font-family:Big,system-ui,sans-serif;font-weight:800;line-height:1.25}
+h2{font-size:clamp(32px,8.6vw,52px);text-align:center;margin:0 16px 6px;text-shadow:0 3px 0 var(--ink)}
+.sub{text-align:center;color:#e9dcff;margin:0 20px 22px}
+section{padding:52px 0 0;max-width:1120px;margin:auto}
+img{display:block;max-width:100%}
+a{color:inherit}
+/* the first screen */
+.hero{position:relative;max-width:none;padding:0;height:calc(100svh - var(--bar) + 18px - env(safe-area-inset-bottom));min-height:470px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:#46508f url(v/hero.webp) center/cover}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(28,11,56,.72),rgba(28,11,56,0) 38%,rgba(28,11,56,0) 52%,rgba(28,11,56,.78) 84%,#1c0b38)}
+.logo{width:min(88vw,430px);height:auto;margin-top:calc(42px + env(safe-area-inset-top));filter:drop-shadow(0 8px 14px #0008);animation:drop .55s cubic-bezier(.2,1.5,.4,1) both}
+.say{text-align:center;padding:0 16px 30px;animation:up .5s .2s both}
+.say h1{font-size:clamp(24px,8.1vw,58px);line-height:1.25;white-space:nowrap;text-shadow:0 4px 0 var(--ink),0 0 24px #000a}
+.say h1 b{color:var(--gold);font-weight:800}
+.say p{font-size:18px;font-weight:600;margin-top:8px;text-shadow:0 2px 6px #000}
+.lang{position:absolute;top:calc(10px + env(safe-area-inset-top));inset-inline-end:10px;display:flex;gap:2px;z-index:3;background:#1a0b1299;border-radius:14px;padding:3px}
+.lang button{all:unset;cursor:pointer;font-size:12px;font-weight:700;min-width:32px;line-height:28px;text-align:center;border-radius:11px;opacity:.8}.lang button.on{background:#fff;color:var(--ink);opacity:1}
+/* the button that is always there */
+.bar{position:fixed;z-index:9;inset:auto 0 0;padding:12px 14px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#1c0b38e6 26%,#1c0b38)}
+.app{display:flex;align-items:center;gap:13px;max-width:480px;margin:auto;min-height:80px;padding:9px 15px;border-radius:26px;border:4px solid var(--ink);background:linear-gradient(#ff7a2e,#e8421d 55%,#c22a10);box-shadow:0 6px 0 var(--ink),0 12px 34px #ff5a2a66,inset 0 4px 0 #fff5;text-decoration:none;animation:beat 2.2s 1.4s ease-in-out infinite}
+.app:active{transform:translateY(5px);box-shadow:0 1px 0 var(--ink);animation:none}
+.app img{width:54px;height:54px;border-radius:13px;border:3px solid var(--ink);flex:none}
+.app b{display:block;font:800 clamp(19px,6.3vw,29px)/1.15 Big,sans-serif;text-shadow:0 2px 0 #0006}
+.app span{font-size:14px;font-weight:600}
+.app svg{margin-inline-start:auto;width:30px;flex:none}
+/* four numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:640px;margin:auto;padding:22px 14px 0;text-align:center}
+.nums b{display:block;font:800 clamp(36px,11vw,58px)/1 Big;color:var(--gold);text-shadow:0 3px 0 var(--ink)}.nums span{font-size:14px;font-weight:600;line-height:1.3;display:block;margin-top:4px}
+/* people */
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 18px 18px;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.who{flex:0 0 min(60vw,226px);scroll-snap-align:center;position:relative;height:352px;border-radius:28px;border:4px solid var(--ink);box-shadow:0 7px 0 var(--ink);overflow:hidden;background:radial-gradient(circle at 50% 36%,var(--a),var(--b) 76%)}
+.who:before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(#fff2 0 9deg,transparent 9deg 18deg)}
+.who img{position:absolute;inset:12px 0 auto;margin:auto;height:278px;width:auto;max-width:none;filter:drop-shadow(0 8px 8px #0006)}
+.who div{position:absolute;inset:auto 0 0;padding:34px 12px 11px;text-align:center;background:linear-gradient(transparent,#1a0b12e0 42%)}
+.who h3{font-size:29px;line-height:1.1}.who p{font-size:14px;font-weight:600;line-height:1.35;margin-top:3px}
+/* how it goes */
+.steps{display:grid;gap:18px;padding:0 16px;list-style:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.steps li{background:#ffffff12;border:2px solid #ffffff24;border-radius:26px;padding:10px 10px 16px}
+.steps img{border-radius:18px;width:100%;aspect-ratio:1000/460;object-fit:cover;background:#0003}
+.steps h3{font-size:25px;margin:13px 8px 0;display:flex;gap:10px;align-items:center}.steps h3 i{font-style:normal;flex:none;width:36px;height:36px;border-radius:12px;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:22px}
+.steps p{margin:4px 8px 0;color:#efe6ff;font-size:16px;line-height:1.5}
+/* no dice */
+.clean{margin:58px 16px 0;max-width:720px;padding:30px 20px 26px;text-align:center;border-radius:30px;border:4px solid var(--ink);background:linear-gradient(#1fae72,#0c6b52);box-shadow:0 7px 0 var(--ink)}
+.clean p{font-size:18px;font-weight:600;line-height:1.55;margin:6px 0 16px}
+.clean ul{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;list-style:none;padding:0}.clean li{background:#fff;color:#0b4f3d;font-weight:800;border-radius:99px;padding:6px 16px;font-size:16px}
+@media(min-width:760px){.clean{margin-inline:auto}}
+/* films */
+.film{flex:0 0 min(64vw,244px);scroll-snap-align:center}
+.film button,.film video{width:100%;aspect-ratio:9/16;border-radius:26px;border:4px solid var(--ink);box-shadow:0 7px 0 var(--ink);display:block;background:#000}
+.film button{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:block;width:100%;aspect-ratio:9/16;border-radius:26px;border:4px solid var(--ink);box-shadow:0 7px 0 var(--ink);overflow:hidden}
+.film button img{width:100%;height:100%;object-fit:cover}
+.film button:after{content:"";position:absolute;inset:0;margin:auto;width:74px;height:74px;border-radius:50%;border:4px solid #fff;background:#e8421de0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/42px no-repeat;box-shadow:0 5px 18px #0008}
+.film h3{font-size:22px;margin:15px 4px 0;text-align:center}
+/* questions */
+.ask{max-width:680px;margin:auto;padding:0 16px;display:grid;gap:10px}
+details{background:#ffffff14;border:2px solid #ffffff24;border-radius:20px;padding:0 18px}
+summary{font-weight:700;font-size:18px;padding:15px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font:800 28px/1 Big;color:var(--gold)}details[open] summary:after{content:"−"}
+details p{padding:0 0 16px;color:#efe6ff}
+footer{text-align:center;font-size:14px;color:#dccff2;padding:44px 20px 10px;line-height:2}footer a{margin:0 7px;white-space:nowrap}footer small{display:block;font-size:12px;line-height:1.6;margin-top:12px;opacity:.85}
+/* the sure way out of Instagram */
+#help{display:none;position:fixed;z-index:20;inset:0;background:#0c0418d9;align-items:flex-end;justify-content:center;padding:14px}#help.on{display:flex}
+#help>div{max-height:88%;overflow:auto;width:100%;max-width:440px;background:#fff;color:var(--ink);border:5px solid var(--ink);border-radius:30px;padding:20px 18px;display:grid;gap:13px;text-align:center;animation:up .3s both}
+#help h3{font-size:29px}
+.step{display:flex;align-items:center;gap:12px;text-align:start;font-weight:700;line-height:1.45}.step em{flex:none;font:800 23px/1 Big;width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:var(--gold);border:3px solid var(--ink)}.step small{display:block;font-size:13px;font-weight:500}
+.dots{display:inline-block;background:var(--ink);color:#fff;border-radius:10px;padding:0 9px;letter-spacing:2px}.or{font-weight:600;font-size:16px;line-height:1.5;background:#fff1cc;border-radius:16px;padding:10px}
+#help button{all:unset;cursor:pointer;display:grid;place-items:center;min-height:54px;border-radius:18px;border:4px solid var(--ink);background:#e9ddff;font-weight:800;font-size:18px;box-shadow:0 4px 0 var(--ink)}#help #x{min-height:40px;background:none;border:0;box-shadow:none;font-size:16px}
+#up{display:none;position:fixed;z-index:21;top:6px;right:12px;width:50px;animation:bob .7s ease-in-out infinite alternate}#up.on{display:block}
+/* on a computer */
+.qr{display:none}
+@media(min-width:860px){.hero{height:min(calc(100vh - 90px),820px);justify-content:center;gap:14px;padding-inline-end:calc(max(40px,50vw - 540px) + 400px);padding-inline-start:max(20px,50vw - 540px)}
+ .hero video{inset:auto;inset-inline-end:max(40px,calc(50vw - 540px));top:50%;translate:0 -50%;width:auto;height:88%;aspect-ratio:9/16;border-radius:36px;border:8px solid var(--ink);box-shadow:0 24px 60px #0009;z-index:1}
+ .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url(v/hero.webp) center 30%/cover;filter:blur(26px) saturate(1.2);scale:1.1}.hero:after{background:linear-gradient(#1c0b388c,#1c0b388c 70%,#1c0b38)}
+ .logo{width:470px;margin:0}.say{padding:0}.say h1{font-size:52px}.lang{inset-inline-end:auto;inset-inline-start:18px}
+ .qr{display:flex;gap:16px;align-items:center;justify-content:center;margin-top:22px;text-align:start;font-weight:600}.qr img{width:124px;height:124px;border-radius:16px;border:4px solid var(--ink)}
+ .row{justify-content:safe center;flex-wrap:wrap}}
+@keyframes drop{from{transform:translateY(-60%) scale(.7);opacity:0}}@keyframes up{from{transform:translateY(40px);opacity:0}}@keyframes beat{0%,62%,100%{transform:scale(1)}74%{transform:scale(1.035)}}@keyframes bob{to{transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<video src="v/hero.mp4" poster="v/hero.webp" autoplay muted loop playsinline aria-hidden="true"></video>
+<div class="lang" dir="ltr"><button type="button" data-l="ar">ع</button><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></div>
+<img class="logo" src="img/logo.webp" width="760" height="343" alt="Stone Royale">
+<div class="say"><h1 data-i="h1">40 مقاتل. جزيرة وحدة.<br><b>واحد غادي يبقى واقف.</b></h1><p data-i="h1p">لعبة كينجي الجديدة خرجات، وفابور 🔥</p>
+<div class="qr"><img src="img/qr.png" alt="QR" width="124" height="124"><span data-i="qr">سكاني بالآيفون ديالك<br>وحمّل اللعبة دابا</span></div></div>
+</header>
+
+<div class="nums"><div><b>40</b><span data-i="n1">مقاتل فكل ماتش</span></div><div><b>6</b><span data-i="n2">دقايق تقريباً</span></div><div><b>8</b><span data-i="n3">شخصيات</span></div><div><b>0</b><span data-i="n4">إشهار</span></div></div>
+
+<section><h2 data-i="who">شكون غادي تختار؟</h2><p class="sub" data-i="whop">نفس الناس اللي كتعرفهم من السلسلة</p>
+<div class="row" id="who"></div></section>
+
+<section><h2 data-i="how">كيفاش كيدوز الماتش</h2><p class="sub" data-i="howp">تصاور ديال اللعبة بصّح</p>
+<ol class="steps">
+<li><img loading="lazy" data-s="drop" alt=""><h3><i>1</i><span data-i="s1">طير وهبط فين بغيتي</span></h3><p data-i="s1p">الغابة، الثلج، الجبال، ولا القرية المهجورة. نتا اللي كتختار.</p></li>
+<li><img loading="lazy" data-s="chest" alt=""><h3><i>2</i><span data-i="s2">قلّب على السلاح</span></h3><p data-i="s2p">رمح، قوس، فاس، ولا نشّابة. حلّ الصناديق قبل ما يسبقك شي واحد.</p></li>
+<li><img loading="lazy" data-s="mist" alt=""><h3><i>3</i><span data-i="s3">هرب من الضباب</span></h3><p data-i="s3p">الجزيرة كتصغار شوية بشوية. بقا الداخل ديال الدائرة.</p></li>
+<li><img loading="lazy" data-s="fight" alt=""><h3><i>4</i><span data-i="s4">دافع على راسك</span></h3><p data-i="s4p">ضرب، صدّ، وتفادى فالوقت المناسب.</p></li>
+<li><img loading="lazy" data-s="squad" alt=""><h3><i>5</i><span data-i="s5">لعب مع صحابك</span></h3><p data-i="s5p">بوحدك، جوج، ولا فرقة كاملة. ولا دير بيت خاص بيكم بالكود.</p></li>
+<li><img loading="lazy" data-s="win" alt=""><h3><i>👑</i><span data-i="s6">كون آخر واحد واقف</span></h3><p data-i="s6p">وعاود ماتش آخر، حيت واحد ما غاديش يكفيك.</p></li>
+</ol></section>
+
+<section class="clean"><h2 data-i="no">بلا نرد. بلا قمار.</h2><p data-i="nop">قلتوها لينا، وسمعنا ليكم. هادي لعبة جديدة من الصفر: كتربح حيت لعبتي مزيان، ماشي حيت رميتي النرد.</p>
+<ul><li data-i="c1">بلا نرد</li><li data-i="c2">بلا قمار</li><li data-i="c3">بلا إشهار</li><li data-i="c4">بلا دم</li><li data-i="c5">بلا شات</li></ul></section>
+
+<section><h2 data-i="film">تفرّج وضحك</h2><p class="sub" data-i="filmp">4 قصص قصيرة من الجزيرة</p>
+<div class="row" id="films"></div></section>
+
+<section><h2 data-i="faq">أسئلة</h2><div class="ask">
+<details><summary data-i="q1">عندي Android، كيفاش ندير؟</summary><p data-i="a1">نسخة Android راها فالتجربة، وقريباً غادي تخرج. تبع <a href="https://www.instagram.com/kounkan.ma/">kounkan.ma</a> وغادي تعرف نهار تكون واجدة.</p></details>
+<details><summary data-i="q2">واش خاصني نخلّص؟</summary><p data-i="a2">لا. اللعبة فابور وتقدر تلعبها بلا ما تخلّص والو. كاين متجر فيه اللبسة والديزاينات للي بغا، وماشي ضروري.</p></details>
+<details><summary data-i="q3">واش كتخدم بلا إنترنت؟</summary><p data-i="a3">خاصك الإنترنت، وحساب فابور كتصاوبو فدقيقة بـ Apple ولا Google ولا الإيميل.</p></details>
+<details><summary data-i="q4">إلا ما كانوش بزاف ديال الناس؟</summary><p data-i="a4">الماتش ديما كيبدا. البلايص الخاوية كيلعب فيها الكمبيوتر.</p></details>
+<details><summary data-i="q5">شمن آيفون خاصني؟</summary><p data-i="a5">آيفون ولا آيباد فيه iOS 16.4 ولا كثر. العمر اللي كاتب App Store هو +13.</p></details>
+</div></section>
+
+<footer><a href="https://www.instagram.com/kounkan.ma/">Instagram</a><a href="https://www.youtube.com/@kounkan.ma.offficial/shorts">YouTube</a><a href="https://game-server-production-f3468056.up.railway.app/privacy" data-i="priv">الخصوصية</a><a href="https://game-server-production-f3468056.up.railway.app/terms" data-i="term">الشروط</a>
+<small dir="ltr">Music in the videos: “Sneaky Snitch”, “Le Grand Chase”, “Five Armies”, “Disco con Tutti” by Kevin MacLeod (incompetech.com), licensed under <a style="margin:0" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. App Store is a trademark of Apple Inc.</small></footer>
+
+<div class="bar"><a class="app" id="go" href="https://apps.apple.com/app/id6851429609"><img src="img/icon.png" alt="" width="54" height="54"><div><b data-i="get">حمّل اللعبة فابور</b><span data-i="getp">آيفون وآيباد · App Store</span></div><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></a></div>
+
+<div id="help" role="dialog" aria-modal="true" aria-labelledby="ht"><div>
+<h3 id="ht" data-i="ht">باقي ليك غير خطوة 👇</h3>
+<p class="step"><em>1</em><span data-i="h1s">كليكي على <b class="dots">•••</b> الفوق فالشاشة</span></p>
+<p class="step"><em>2</em><span data-i="h2s">ختار «<bdi>Open in external browser</bdi>»<small>«فتح في متصفح خارجي» · <bdi>Ouvrir dans un navigateur externe</bdi></small></span></p>
+<p class="step"><em>3</em><span data-i="h3s">غادي يتحلّ App Store. حمّل ولعب!</span></p>
+<p class="or" data-i="hor">ولا حلّ App Store وقلّب على: <b><bdi>Stone Royale</bdi></b></p>
+<button id="copy" type="button" data-i="cp">نسخ الرابط</button><button id="x" type="button" data-i="cl">سدّ</button>
+</div></div>
+<svg id="up" viewBox="0 0 24 24" fill="none" stroke="#ffc93c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg>
+
+<script>
+(function(){
+var URL_="https://apps.apple.com/app/id6851429609",ua=navigator.userAgent,$=function(i){return document.getElementById(i)},all=function(s){return [].slice.call(document.querySelectorAll(s))};
+var iOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),droid=/Android/i.test(ua),insta=/Instagram/i.test(ua),inApp=/Instagram|FBAN|FBAV|FB_IAB|Messenger|Threads|Barcelona|TikTok|musical_ly|Bytedance|Snapchat/i.test(ua);
+// ---- words: the page itself is in Darija, here are French and English
+var T={fr:{h1:"40 combattants. Une île.<br><b>Un seul restera debout.</b>",h1p:"Le nouveau jeu de Kenji est sorti, et il est gratuit 🔥",qr:"Scanne avec ton iPhone<br>et télécharge le jeu",n1:"combattants par partie",n2:"minutes environ",n3:"personnages",n4:"pub",who:"Tu choisis qui ?",whop:"Les personnages de la série",how:"Une partie, étape par étape",howp:"De vraies images du jeu",s1:"Vole et atterris où tu veux",s1p:"La forêt, la neige, les montagnes ou le village abandonné : c'est toi qui choisis.",s2:"Trouve une arme",s2p:"Lance, arc, hache ou arbalète. Ouvre les coffres avant les autres.",s3:"Fuis la Brume",s3p:"L'île rétrécit petit à petit. Reste dans le cercle.",s4:"Défends-toi",s4p:"Frappe, bloque et esquive au bon moment.",s5:"Joue avec tes amis",s5p:"Solo, duo ou équipe. Ou une salle privée avec un code.",s6:"Sois le dernier debout",s6p:"Et relance une partie : une seule ne suffit jamais.",no:"Sans dés. Sans jeu d'argent.",nop:"Vous nous l'avez dit, on vous a écoutés. C'est un tout nouveau jeu : tu gagnes parce que tu joues bien, pas parce que tu lances un dé.",c1:"Sans dés",c2:"Sans jeu d'argent",c3:"Sans pub",c4:"Sans sang",c5:"Sans chat",film:"Regarde et rigole",filmp:"4 petites histoires de l'île",faq:"Questions",q1:"J'ai un Android, je fais comment ?",a1:"La version Android est en test et arrive bientôt. Suis <a href=\"https://www.instagram.com/kounkan.ma/\">kounkan.ma</a> pour connaître le jour de la sortie.",q2:"Est-ce que je dois payer ?",a2:"Non. Le jeu est gratuit et se joue sans rien payer. Il y a une boutique de tenues et de designs pour ceux qui veulent.",q3:"Ça marche sans internet ?",a3:"Il faut internet et un compte gratuit : Apple, Google ou e-mail.",q4:"Et s'il n'y a pas assez de monde ?",a4:"La partie commence toujours. L'ordinateur joue les places vides.",q5:"Quel iPhone faut-il ?",a5:"Un iPhone ou un iPad avec iOS 16.4 ou plus. Âge indiqué sur l'App Store : 13+.",priv:"Confidentialité",term:"Conditions",get:"Télécharger gratuit",getp:"iPhone et iPad · App Store",ht:"Encore une étape 👇",h1s:"Touche <b class=\"dots\">•••</b> en haut de l'écran",h2s:"Choisis « Ouvrir dans un navigateur externe »<small>Open in external browser</small>",h3s:"L'App Store s'ouvre. Télécharge et joue !",hor:"Ou ouvre l'App Store et cherche : <b>Stone Royale</b>",cp:"Copier le lien",cl:"Fermer",dr:"Bientôt sur Android",drp:"Suis kounkan.ma pour le savoir",ok:"Copié ✅ Colle-le dans Safari"},
+en:{h1:"40 fighters. One island.<br><b>One is left standing.</b>",h1p:"Kenji's new game is out, and it is free 🔥",qr:"Scan with your iPhone<br>and get the game",n1:"fighters in a match",n2:"minutes, about",n3:"characters",n4:"ads",who:"Who will you pick?",whop:"The people you know from the series",how:"How a match goes",howp:"Real pictures of the game",s1:"Fly in and land anywhere",s1p:"The forest, the snow, the mountains or the abandoned village. You choose.",s2:"Find a weapon",s2p:"Spear, bow, axe or crossbow. Open the chests before the others do.",s3:"Outrun the Mist",s3p:"The island gets smaller and smaller. Stay inside the ring.",s4:"Stand your ground",s4p:"Strike, block and dodge at the right moment.",s5:"Play with friends",s5p:"Solo, duo or squad. Or a private room with a code.",s6:"Be the last one standing",s6p:"Then play again, because one match is never enough.",no:"No dice. No gambling.",nop:"You told us, and we listened. This is a brand-new game: you win because you play well, not because you rolled a dice.",c1:"No dice",c2:"No gambling",c3:"No ads",c4:"No blood",c5:"No chat",film:"Watch and laugh",filmp:"4 short stories from the island",faq:"Questions",q1:"I have an Android phone. What now?",a1:"The Android version is being tested and comes soon. Follow <a href=\"https://www.instagram.com/kounkan.ma/\">kounkan.ma</a> to hear the day.",q2:"Do I have to pay?",a2:"No. The game is free, and you can play without paying. There is a shop with outfits and designs for those who want them.",q3:"Does it work offline?",a3:"You need the internet and a free account: Apple, Google or e-mail.",q4:"What if there are not enough people?",a4:"A match always starts. The computer plays the empty places.",q5:"Which iPhone do I need?",a5:"An iPhone or iPad with iOS 16.4 or later. Age on the App Store: 13+.",priv:"Privacy",term:"Terms",get:"Get it free",getp:"iPhone and iPad · App Store",ht:"One more step 👇",h1s:"Tap <b class=\"dots\">•••</b> at the top of the screen",h2s:"Choose “Open in external browser”",h3s:"The App Store opens. Get it and play!",hor:"Or open the App Store and search: <b>Stone Royale</b>",cp:"Copy the link",cl:"Close",dr:"Coming soon to Android",drp:"Follow kounkan.ma to hear the day",ok:"Copied ✅ Paste it in Safari"},
+ar:{dr:"قريباً على Android",drp:"تبع kounkan.ma باش تعرف نهار تخرج",ok:"تنسخ ✅ لصقو فـ Safari"}};
+var W=[["kenji","#ffd86b","#e0541f",["كينجي","جا من بعيد، وباقي فيه النعاس"],["Kenji","Il vient de loin et il a encore sommeil"],["Kenji","Came from far away. Still sleepy"]],
+["vex","#8ff0ff","#2468c8",["فيكس","كيسبقك قبل ما تشوفو"],["Vex","Il passe avant que tu le voies"],["Vex","Gone before you see him"]],
+["dorn","#c9b7ff","#4a2a96",["دورن","ضربة وحدة وسالينا"],["Dorn","Un seul coup, et c'est fini"],["Dorn","One hit and it is over"]],
+["ari","#ffb3a1","#c03552",["آري","عينها ما كتغلطش"],["Ari","Son œil ne se trompe jamais"],["Ari","Her eye never misses"]],
+["krik","#ffe27a","#b9731a",["كريك","الزعيم، وعارف كل صندوق فين"],["Krik","Le chef. Il connaît chaque coffre"],["Krik","The chief. Knows every chest"]],
+["bren","#b6f59a","#2b8a4e",["برين","صعيب تهرسو"],["Bren","Très dur à battre"],["Bren","Very hard to break"]],
+["grom","#ffc58a","#8e3f22",["غروم","كيرمي الرمح وكيصيب"],["Grom","Quand il lance, il touche"],["Grom","When he throws, he hits"]],
+["nia","#ffb0e6","#8c2f8f",["نيا","كتجري وما كتعياش"],["Nia","Elle court sans se fatiguer"],["Nia","Runs and never gets tired"]]];
+var V=[["dinner",["العشااا!","Le dîner est prêt !","Dinner!"]],["bush",["هاد الشجيرة تحركات!","Ce buisson a bougé !","That bush just moved!"]],["last",["بقاو غير جوج","Plus que deux","The last two"]],["arrow",["سهم واحد","Une seule flèche","One arrow"]]];
+var base={};all("[data-i]").forEach(function(e){base[e.dataset.i]=e.innerHTML});var L="ar";
+function show(l){L=l;var k={ar:0,fr:1,en:2}[l],d=T[l];document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  all("[data-i]").forEach(function(e){e.innerHTML=(d&&d[e.dataset.i])||base[e.dataset.i]});all("[data-l]").forEach(function(b){b.classList.toggle("on",b.dataset.l===l)});all("[data-s]").forEach(function(i){i.src="img/"+l+"-"+i.dataset.s+".webp"});
+  $("who").innerHTML=W.map(function(w){var n=w[3+k];return '<div class="who" style="--a:'+w[1]+';--b:'+w[2]+'"><img loading="lazy" src="img/'+w[0]+'.webp" alt=""><div><h3>'+n[0]+'</h3><p>'+n[1]+'</p></div></div>'}).join("");
+  $("films").innerHTML=V.map(function(v,i){return '<div class="film"><button type="button" data-v="'+v[0]+'" aria-label="'+v[1][k]+'"><img loading="lazy" src="v/'+v[0]+'.webp" alt=""></button><h3>'+v[1][k]+'</h3></div>'}).join("");
+  if(droid){var g=$("go");g.href="https://www.instagram.com/kounkan.ma/";g.querySelector("b").textContent=d.dr;g.querySelector("span").textContent=d.drp;g.querySelector("svg").style.display="none"}}
+var want=null;try{want=localStorage.lang}catch(_){}if(!want){var ls=(navigator.languages||[navigator.language||"ar"]).join(",").toLowerCase();want=insta||/(^|,)(ar|fr|ber|zgh|shi|tzm)/.test(ls)?"ar":"en"}show(want==="fr"||want==="en"?want:"ar");
+all("[data-l]").forEach(function(b){b.onclick=function(){show(b.dataset.l);try{localStorage.lang=b.dataset.l}catch(_){}}});
+// ---- films: loaded only when somebody taps
+$("films").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;all("#films video").forEach(function(v){v.pause()});var v=document.createElement("video");v.src="v/"+b.dataset.v+".mp4";v.poster="v/"+b.dataset.v+".webp";v.controls=true;v.playsInline=true;v.setAttribute("playsinline","");b.replaceWith(v);v.play().catch(function(){})});
+// ---- to the App Store. Browsers inside apps on the iPhone block the link: the tap first asks Instagram for a real browser; if that fails, the sure way is shown.
+var left=false,out=function(){left=true};document.addEventListener("visibilitychange",function(){if(document.hidden)out()});addEventListener("pagehide",out);
+var help=function(on){$("help").classList.toggle("on",on);$("up").classList.toggle("on",on)};
+if(iOS&&inApp)try{history.replaceState(null,"","?go")}catch(_){}
+if(iOS&&inApp)$("go").addEventListener("click",function(e){e.preventDefault();left=false;location.href=insta?"instagram://extbrowser/?url="+encodeURIComponent(URL_):"x-safari-"+URL_;setTimeout(function(){if(!left)help(true)},1300)});
+else if(iOS){try{if(!sessionStorage.k){sessionStorage.k=1;if(/[?&]go\b/.test(location.search)||/instagram|l\.facebook/.test(document.referrer))setTimeout(function(){location.href=URL_},500)}}catch(_){}}
+$("x").onclick=function(){help(false)};$("help").onclick=function(e){if(e.target===this)help(false)};
+$("copy").onclick=function(){var b=this,ok=function(){b.textContent=T[L].ok},old=function(){var t=document.createElement("textarea");t.value=URL_;document.body.appendChild(t);t.select();t.setSelectionRange(0,99);try{document.execCommand("copy")&&ok()}catch(_){}t.remove()};navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(URL_).then(ok,old):old()};
+var hv=document.querySelector(".hero video"),go=function(){var p=hv.play();p&&p.catch(function(){})};go();addEventListener("touchstart",go,{once:true,passive:true});
+})();
+</script>
+</body>
+</html>
