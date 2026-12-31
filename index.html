@@ -170,7 +170,7 @@ var W=[["kenji","#ffd86b","#e0541f",["كينجي","جا من بعيد، وباق
 ["bren","#b6f59a","#2b8a4e",["برين","صعيب تهرسو"],["Bren","Très dur à battre"],["Bren","Very hard to break"]],
 ["grom","#ffc58a","#8e3f22",["غروم","كيرمي الرمح وكيصيب"],["Grom","Quand il lance, il touche"],["Grom","When he throws, he hits"]],
 ["nia","#ffb0e6","#8c2f8f",["نيا","كتجري وما كتعياش"],["Nia","Elle court sans se fatiguer"],["Nia","Runs and never gets tired"]]];
-var V=[["dinner",["العشااا!","Le dîner est prêt !","Dinner!"]],["bush",["هاد الشجيرة تحركات!","Ce buisson a bougé !","That bush just moved!"]],["last",["بقاو غير جوج","Plus que deux","The last two"]],["arrow",["سهم واحد","Une seule flèche","One arrow"]]];
+var V=[["dinner",["العشااا!","Le dîner est prêt !","Dinner!"]],["bush",["هاد الشجيرة تحركات!","Ce buisson a bougé !","That bush just moved!"]],["arrow",["سهم واحد","Une seule flèche","One arrow"]]];
 var base={};all("[data-i]").forEach(function(e){base[e.dataset.i]=e.innerHTML});var L="ar";
 function show(l){L=l;var k={ar:0,fr:1,en:2}[l],d=T[l];document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
   all("[data-i]").forEach(function(e){e.innerHTML=(d&&d[e.dataset.i])||base[e.dataset.i]});all("[data-l]").forEach(function(b){b.classList.toggle("on",b.dataset.l===l)});all("[data-s]").forEach(function(i){i.src="img/"+l+"-"+i.dataset.s+".webp"});
